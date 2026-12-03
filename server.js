@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json());
 
 // ВНИМАНИЕ: Обязательно вставьте сюда токен вашего бота!
-const BOT_TOKEN = 'ВАШ_ТОКЕН_БОТА'; 
+const BOT_TOKEN = const BOT_TOKEN = '8740793502:AAGvzLx9FdNnmVlKHUNDP5IVooplXTM6Szc';
 const DB_FILE = './project_db.json';
 
 function readDB() {
